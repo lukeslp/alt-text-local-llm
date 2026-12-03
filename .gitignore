@@ -1,0 +1,50 @@
+# Dependencies
+node_modules/
+
+# Build outputs
+dist/
+dist_electron/
+build/*
+!build/entitlements.mac.plist
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE files
+.idea/
+.vscode/
+*.sublime-*
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Electron build artifacts
+out/
+.DS_Store
+
+# Local dev / agent artifacts
+CLAUDE.md
+.aider*
+
+# Backups and generated styles
+*.bak
+*.backup
+*~
+css/dist/
+assets/icon.iconset/
+
+# Local editor and agent state
+.cursor/
+.claude/
+.codex/
+.agents/
